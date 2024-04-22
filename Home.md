@@ -16,11 +16,11 @@ What?Why?How?
 6. Sử dụng hệ quản lý CSDL, dễ xây dựng thực thể, thuộc tính, liên hệ
 
 # Web Development
-1. Technologies
- Front end:
- Backend:
- Database:
-2. Chức năng chính
+1. Technologies 
+ Front end: 
+ Backend: 
+ Database: 
+2. Chức năng chính 
 2.1. What? Why? How?
 + Tải file
 + Hiển thị file
